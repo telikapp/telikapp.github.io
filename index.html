@@ -29,7 +29,7 @@
       "name": "Telik",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Android TV 13 or newer",
-      "softwareVersion": "3.1.0",
+      "softwareVersion": "3.5.0",
       "description": "Control Android TV with the built-in iPhone Apple TV Remote and keyboard, mirror over AirPlay, add the TV to Apple Home, and use a Home screen with Continue watching, weather and 4K aerial screensavers.",
       "url": "https://telikapp.github.io/",
       "downloadUrl": "https://github.com/telikapp/telik/releases/latest",
@@ -95,7 +95,7 @@ addEventListener('DOMContentLoaded', () => {
 
   <main>
     <div class="hero">
-      <p class="eyebrow"><b>Telik 3.2</b> for Android TV</p>
+      <p class="eyebrow"><b>Telik 3.5</b> for Android TV</p>
       <h1>Android TV. <span class="grad">Now speaks iPhone.</span></h1>
       <p class="lead">The remote in Control Center. The iPhone keyboard. AirPlay. Apple Home. AirPods. Claude. <strong>One free app on the TV, and nothing else.</strong></p>
       <div class="cta">
@@ -155,7 +155,7 @@ addEventListener('DOMContentLoaded', () => {
 
     <section id="home" class="chapter">
       <h2 class="reveal">A Home screen that knows what you watch.</h2>
-      <p class="sub reveal">Continue watching from all your apps, the programs of the app in focus, the weather by the clock. Made fast for low-end TV chips.</p>
+      <p class="sub reveal">Continue watching from all your apps, the programs of the app in focus, the time large enough to read from the sofa. Made for low-end TV chips.</p>
       <div class="bento">
         <article class="glass tile s3 t-violet reveal">
           <span class="k">Continue watching</span>
@@ -169,16 +169,28 @@ addEventListener('DOMContentLoaded', () => {
           <p>Move the focus to an app, and its programs fill the top of the screen in full resolution.</p>
           <div class="shelf" aria-hidden="true"><b>Glass Harbor</b><span>Season 2 · Episode 4</span></div>
         </article>
-        <article class="glass tile s4 t-amber reveal">
+        <article class="glass tile s4 sky reveal">
           <span class="k">Weather</span>
-          <h3>Five days, next to the clock.</h3>
-          <p>Choose your city in the settings. Move the focus to the weather to see the forecast.</p>
+          <h3>The whole screen is the weather.</h3>
+          <p>Move the focus to the weather tile. Rain falls, snow comes down, stars shine over the hills, and the next five days show in front.</p>
           <div class="forecast" aria-hidden="true"><div>Mon<b>18°</b><i class="wx sun"></i></div><div>Tue<b>16°</b><i class="wx cloud"></i></div><div>Wed<b>14°</b><i class="wx rain"></i></div><div>Thu<b>17°</b><i class="wx cloud"></i></div><div>Fri<b>20°</b><i class="wx sun"></i></div></div>
         </article>
         <article class="glass tile s2 t-green reveal">
           <span class="k">Nothing extra</span>
           <h3>No box. No server. No phone app.</h3>
           <p>No Homebridge, Raspberry Pi or Termux. Telik lives on the TV and starts by itself after it boots.</p>
+        </article>
+        <article class="glass tile s3 t-green reveal">
+          <span class="k">Live tiles</span>
+          <h3>The time, the timer and the music, next to your apps.</h3>
+          <p>The tiles show the weather, the battery of the iPhone and the AirPods, the sleep timer and the track that plays.</p>
+          <div class="live" aria-hidden="true"><div class="now"><span>Thursday, December 31</span><b>21:40</b></div><div class="ring" style="--p:64%"><b>64%</b></div><div class="ring timer" style="--p:70%"><b>42 min</b></div></div>
+        </article>
+        <article class="glass tile s3 t-violet reveal">
+          <span class="k">One row</span>
+          <h3>One row first. The rest is one press away.</h3>
+          <p>The Home screen starts with your favorites and the art of the first app. Down shows all other rows.</p>
+          <div class="dock" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         </article>
       </div>
     </section>

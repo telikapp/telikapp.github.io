@@ -614,3 +614,18 @@ html:not(.js) .stage .L-home, html:not(.js) .stage .P-touch { opacity: 1; }
 .island::after { content: ""; position: absolute; right: 18%; top: 50%; width: 2.6cqw; height: 2.6cqw; margin-top: -1.3cqw; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #2d3b6b, #05060a 70%); }
 .devices .buds { width: clamp(150px, 30%, 290px); right: -6%; bottom: -10%; }
 @media (max-width: 860px) { .devices .buds { width: 32%; right: -16%; bottom: -34%; } }
+
+/* Telik 3.5: the weather landscape, the live tiles and the first row. */
+.tile.sky { background: linear-gradient(180deg, rgb(6 11 34 / 55%), rgb(6 11 34 / 15%) 55%, rgb(0 0 0 / 45%)), url("assets/weather-night.jpg") center / cover; }
+.tile.sky p, .tile.sky .k { color: rgb(255 255 255 / 85%); }
+.live { display: flex; align-items: center; gap: 16px; margin-top: auto; padding-top: 24px; }
+.live .now { flex: 1; min-width: 0; }
+.live .now span { display: block; font-size: 13px; color: var(--muted); }
+.live .now b { font-size: clamp(40px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.ring { width: 76px; height: 76px; flex: none; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(closest-side, #17171c 78%, transparent 80%), conic-gradient(var(--ring, #34c759) var(--p), rgb(255 255 255 / 14%) 0); }
+.ring.timer { --ring: var(--amber); }
+.ring b { font-size: 14px; }
+.tile p:has(+ .dock), .tile p:has(+ .shelf) { margin-bottom: 20px; }
+.dock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; align-items: end; margin-top: auto; padding: 72px 16px 16px; border-radius: 18px; background: linear-gradient(200deg, rgb(94 92 230 / 60%), rgb(10 10 16 / 80%) 75%); }
+.dock i { aspect-ratio: 16 / 9; border-radius: 8px; background: rgb(255 255 255 / 22%); }
+.dock i:first-child { background: #fff; transform: scale(1.12); }
